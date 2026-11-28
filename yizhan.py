@@ -16,7 +16,7 @@ import zipfile
 from pathlib import Path
 
 APP = "译站"
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 PROTO = "yizhan/1"
 DEFAULT_TIMEOUT = 20.0
 SUPPORTED = ["python", "java", "node", "c", "powershell"]
